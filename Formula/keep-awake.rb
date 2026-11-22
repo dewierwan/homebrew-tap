@@ -23,13 +23,10 @@ class KeepAwake < Formula
 
   def caveats
     <<~EOS
-      Start Keep Awake now, and at every login:
-        brew services start keep-awake
+      Once it is started, look for the eye icon in the menu bar.
 
-      Then look for the eye icon in the menu bar.
-
-      After `brew upgrade keep-awake`, restart it:
-        brew services restart keep-awake
+      After `brew upgrade`, restart it to run the new version:
+        brew services restart dewierwan/tap/keep-awake
     EOS
   end
 
