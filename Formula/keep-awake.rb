@@ -1,8 +1,8 @@
 class KeepAwake < Formula
   desc "Menu bar app that keeps a MacBook awake for a set time, lid open or closed"
   homepage "https://github.com/dewierwan/keep-awake"
-  url "https://github.com/dewierwan/keep-awake/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "d7a26371250037cd5b2f85eaff321102496e7748a5188170a8b09702eaa4f4e3"
+  url "https://github.com/dewierwan/keep-awake/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "087ee71f7784c9c2b12e51867c4dc81aa3e7935aa0bccd07ed97bcbe9872db5e"
   license "MIT"
   head "https://github.com/dewierwan/keep-awake.git", branch: "main"
 
